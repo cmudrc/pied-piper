@@ -29,6 +29,11 @@ affiliations:
     name: Department of Natural Resources and the Environment, Cornell University, USA
     ror: 05bnh6r87
 date: 13 October 2025
+reviewers:
+  - github: EwoutH
+    given-names: Ewout
+    surname: ter Hoeven
+    orcid: 0009-0002-0805-3425
 bibliography: paper.bib
 ---
 
